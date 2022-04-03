@@ -9,5 +9,5 @@
 * [Protokoll 29.03.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-29.03.22)
 
 ## KI
-* [Protokoll-KI 22.03.22]
+* [Protokoll-KI 22.03.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-KI-22.03.22)
 ### KI- Kartierung/Bahnplanung
