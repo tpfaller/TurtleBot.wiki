@@ -99,12 +99,12 @@ Konzeption und Implementierung des Softwaregesamtsystems
 * Funktionierender Protoyp: 10.06.2022
 
 ## Aufgabenverteilung:
-* Kameradaten Roboter: Manuel Heins
-* Unterstützung Objekterkennungs-Node: Manuel Heins
+* Kameradaten Roboter: Manuel
+* Unterstützung Objekterkennungs-Node: Manuel
 * Lidardaten Roboter: Alex
 * Unterstützung SLAM-Node: Alex
-* Kommunikation UI - Roboter: Manuel Voit
-* Anbindung Top Down Kamera: Manuel Voit
+* Kommunikation UI - Roboter: Team
+* Anbindung Top Down Kamera: Team
 
 ## Fragen:
 * Fährt Roboter Münzen aktiv an oder ist es die Aufgabe des Nutzers den Roboter dazu zu bringen?
