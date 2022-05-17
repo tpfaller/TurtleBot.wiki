@@ -1,3 +1,9 @@
+# Protokoll 03.05.22
+
+| Protokollführer | Datum | Ort |
+| --- | --- | --- |
+| Sophia | 03.05.1022 | D103 |
+
 ## Über "On-Campus Festival":
 - Ansprechpartnerin: Marion Kühn (Mitorganisatorin des Festivals)
 - 24. Juni, 15:30 Uhr, open-end
