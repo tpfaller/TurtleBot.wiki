@@ -26,4 +26,5 @@
 * [Nutzerstudie Auswertung](https://github.com/tpfaller/TurtleBot/wiki/Nutzerstudie-Auswertung)
 
 ## INF
-* [Meilensteine](https://github.com/manuel-voit/TurtleBot/wiki/Meilensteine)
+* [Meilensteine](https://github.com/tpfaller/TurtleBot/wiki/Meilensteine)
+* [Architekturentwurf](https://github.com/tpfaller/TurtleBot/wiki/Architekturentwurf)
