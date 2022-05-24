@@ -1,3 +1,10 @@
+# Protokoll 24.05.22
+
+| Protokollführer | Datum | Ort |
+| --- | --- | --- |
+| Sophia | 24.05.1022 | D103 |
+
+
 ## Update KI-Objekterkennung
 - nächster Schritt: Testen mit TurtleBot
 
