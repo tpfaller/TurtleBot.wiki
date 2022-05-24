@@ -12,6 +12,9 @@
 * [Protokoll 12.04.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-12.04.22)
 * [Protokoll 03.05.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-03.05.22)
 * [Protokoll 17.05.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-17.05.22)
+* [Protokoll 17.05.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-17.05.22)
+* [Protokoll 24.05.22](https://github.com/manuel-voit/TurtleBot/wiki/Protokoll-24.05.22)
+
 
 
 ## KI
